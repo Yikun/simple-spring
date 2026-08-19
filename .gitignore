@@ -1,0 +1,21 @@
+# Compiled class files
+*.class
+# Maven build output
+target/
+# Package files
+*.jar
+*.war
+*.ear
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+# OS files
+.DS_Store
+Thumbs.db
+# Logs
+*.log
